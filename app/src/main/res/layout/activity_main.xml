@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#217621"
+    android:backgroundTint="#06400A">  <!-- Set your background image here -->
+
+    <!-- Logo (Heron Company) -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:src="@drawable/heron" />  <!-- Set logo image here -->
+
+    <!-- First part of the Welcome Text (Welcome to) -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="22dp"
+        android:gravity="center"
+        android:text="Welcome to"
+        android:textColor="#ffffff"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- Second part of the Welcome Text (HERON COMPANY) -->
+    <TextView
+        android:id="@+id/heronCompanyText"
+        android:layout_width="250dp"
+        android:layout_height="85dp"
+        android:layout_below="@id/welcomeText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="HERON COMPANY"
+        android:textColor="#ffffff"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- LOGIN Button (superButton) -->
+    <Button
+        android:id="@+id/superButtonLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/heronCompanyText"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="20dp"
+        android:backgroundTint="#052A05"
+        android:text="LOG IN"
+        android:textSize="23sp" />
+
+    <!-- SIGN UP Button (superButton) -->
+    <Button
+        android:id="@+id/superButtonSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/superButtonLogin"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="20dp"
+        android:backgroundTint="#052A05"
+        android:text="SIGN UP"
+        android:textSize="23sp" />
+
+
+
+</RelativeLayout>

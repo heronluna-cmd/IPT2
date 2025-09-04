@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Set the shape to a rectangle -->
+    <solid android:color="#ffffff"/>  <!-- Background color of the EditText -->
+
+    <!-- Set the border -->
+    <corners android:radius="20dp"/>  <!-- Rounded corners -->
+
+    <!-- Set the border color and width -->
+    <stroke
+        android:color="#A5D6A7"
+        android:width="2dp"/>
+
+    <!-- Optional padding to make the text inside the EditText not touch the border -->
+    <padding
+        android:left="16dp"
+        android:right="16dp"
+        android:top="8dp"
+        android:bottom="8dp"/>
+</shape>
